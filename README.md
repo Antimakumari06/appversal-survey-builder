@@ -2,8 +2,8 @@
 
 A React app to build a survey campaign from **Content** and **Styling** tabs, with a **live mobile preview** that updates instantly (no Save button, no refresh).
 
-**Live Demo:** _paste your Vercel link here_
-**GitHub Repo:** _paste your repository link here_
+**Live Demo:** [https://appversal-survey-builder-lovat.vercel.app/](https://appversal-survey-builder-lovat.vercel.app/)
+**GitHub Repo:** [https://github.com/Antimakumari06/appversal-survey-builder](https://github.com/Antimakumari06/appversal-survey-builder)
 
 ## Features
 
@@ -75,4 +75,4 @@ appversal-survey-builder/
 
 Deployed on Vercel (build command `npm run build`, output directory `dist`).
 
-**Live link:** _paste your deployed URL here_
+**Live link:** [https://appversal-survey-builder-lovat.vercel.app/](https://appversal-survey-builder-lovat.vercel.app/)
